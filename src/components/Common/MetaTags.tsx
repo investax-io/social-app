@@ -6,8 +6,8 @@ interface MetaTagsProps {
 }
 
 const MetaTags = ({
-  title = "Avantgarde",
-  description = "Avantgarde is a social network for the open web"
+  title = "InvestaX",
+  description = "InvestaX is a social network for the open web"
 }: MetaTagsProps) => {
   return (
     <Helmet>

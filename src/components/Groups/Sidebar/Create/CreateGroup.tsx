@@ -35,7 +35,7 @@ const CreateGroup = () => {
       <Card as="aside" className="space-y-4 p-5">
         <div className="space-y-1">
           <H5>Create a group</H5>
-          <div>Create a new group on Avantgarde</div>
+          <div>Create a new group on InvestaX</div>
         </div>
         <Button
           onClick={() => {

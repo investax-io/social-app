@@ -11,13 +11,13 @@ const Support = () => {
           <H3>Support</H3>
           <p className="mt-3">
             For assistance, please email us at{" "}
-            <Link to="mailto:support@avantgarde.social">support@avantgarde.social</Link> with a
+            <Link to="mailto:support@investax.social">support@investax.social</Link> with a
             detailed description of your issue and how we can assist you.
           </p>
           <div className="my-5 flex flex-col space-y-2">
             <Link to="/guidelines">Community Guidelines</Link>
             <Link to="/terms">Terms of Service</Link>
-            <Link to="/privacy">Avantgarde Privacy Policy</Link>
+            <Link to="/privacy">InvestaX Privacy Policy</Link>
             <Link
               rel="noreferrer noopener"
               target="_blank"

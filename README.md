@@ -16,7 +16,7 @@ Simply install using npm: `npm install -g pnpm`
 ### Clone the Repository
 
 ```bash
-git clone git@github.com:avantgardesocial/avantgarde.social.git
+git clone git@github.com:InvestaXLtd/social.git
 ```
 
 ### Install NVM and pnpm
