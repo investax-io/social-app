@@ -1,8 +1,8 @@
-# Avant Social
+# InvestaX Social
 
 ## Requirements
 
-To start working with the Avant Social, ensure the following tools are installed:
+To start working with the InvestaX Social, ensure the following tools are installed:
 
 - [Node.js](https://nodejs.org/en/download/) (v22 or higher) - the JavaScript runtime used in this project.
 - [pnpm](https://pnpm.io/installation) - the package manager used throughout this repository.
