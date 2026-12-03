@@ -32,7 +32,7 @@
     "browser-image-compression": "^2.0.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "dayjs": "^1.11.18",
+    "dayjs": "^1.11.21",
     "family": "^0.1.4",
     "graphql": "^16.12.0",
     "husky": "^9.1.7",
